@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "882860405634",
+    "project_id": "com-example-jeffrey-b167b",
+    "storage_bucket": "com-example-jeffrey-b167b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882860405634:android:18d3ba9da869a784a4159b",
+        "android_client_info": {
+          "package_name": "com.example.jeffrey"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArKPQ65wsowyPObRPbLei_nTaEEsS_jlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
